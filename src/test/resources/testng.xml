@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="RahulShetty Test Suite">
+    <test name="Smoke e2e Booking Tests">
+        <classes>
+            <class name="apiTests.BookingSmokeTests"/>
+        </classes>
+    </test>
+    <test name="Smoke Get Booking Tests">
+        <classes>
+            <class name="apiTests.GetBookingTest"/>
+        </classes>
+    </test>
+</suite>
